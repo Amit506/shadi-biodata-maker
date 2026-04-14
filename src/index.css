@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Great+Vibes&display=swap');
+
+:root {
+  /* System Global Variables */
+  --sys-bg: #f8fafc;
+  --sys-text: #0f172a;
+  --sys-surface: #ffffff;
+  --sys-primary: #e11d48;
+  --sys-primary-hover: #be123c;
+  --sys-radius: 12px;
+  --sys-font-sans: 'Inter', sans-serif;
+  --sys-font-display: 'Outfit', sans-serif;
+}
+
+/* Base resets */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: var(--sys-font-sans);
+  background-color: var(--sys-bg);
+  color: var(--sys-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography styles */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--sys-font-display);
+}
+
+/* Theme variables that apply inside the template container */
+.biodata-template {
+  /* Base Variables per theme overridden via data-theme */
+  --t-primary: #333;
+  --t-secondary: #666;
+  --t-text: #1a1a1a;
+  --t-bg: #ffffff;
+  --t-heading-font: 'Outfit', sans-serif;
+  --t-body-font: 'Inter', sans-serif;
+  --t-accent-font: 'Great Vibes', cursive;
+  --t-border: 1px solid #e5e7eb;
+  --t-radius: 8px;
+
+  background-color: var(--t-bg);
+  color: var(--t-text);
+  font-family: var(--t-body-font);
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1.414; /* A4 Ratio roughly */
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================================================
+   10 THEMES
+   ========================================================= */
+
+/* 1. Royal Red & Gold */
+.biodata-template[data-theme="royal-red"] {
+  --t-primary: #9b1c31; /* Deep maroon/red */
+  --t-secondary: #d4af37; /* Gold */
+  --t-text: #331a1f;
+  --t-bg: #fffbfb;
+  --t-heading-font: 'Playfair Display', serif;
+  --t-accent-font: 'Great Vibes', cursive;
+  --t-border: 2px solid var(--t-secondary);
+}
+
+/* 2. Emerald Heritage */
+.biodata-template[data-theme="emerald"] {
+  --t-primary: #1b4332; /* Deep emerald */
+  --t-secondary: #cba85a; /* Pale gold */
+  --t-text: #081c15;
+  --t-bg: #f5fcf8;
+  --t-heading-font: 'Playfair Display', serif;
+  --t-border: 2px solid var(--t-secondary);
+}
+
+/* 3. Pastel Lotus */
+.biodata-template[data-theme="pastel-lotus"] {
+  --t-primary: #d18a99; /* Lotus pink */
+  --t-secondary: #7e8d85; /* Sage green */
+  --t-text: #4a4a4a;
+  --t-bg: #fffafb;
+  --t-heading-font: 'Outfit', sans-serif;
+  --t-border: 1px solid #f0dee1;
+}
+
+/* 4. Marigold Bliss */
+.biodata-template[data-theme="marigold"] {
+  --t-primary: #e67e22; /* Orange */
+  --t-secondary: #f1c40f; /* Marigold */
+  --t-text: #4d2b0e;
+  --t-bg: #fffcf5;
+  --t-heading-font: 'Playfair Display', serif;
+  --t-border: 2px dashed var(--t-primary);
+}
+
+/* 5. Midnight Sapphire */
+.biodata-template[data-theme="midnight"] {
+  --t-primary: #192a56; /* Deep blue */
+  --t-secondary: #e0e0e0; /* Silver */
+  --t-text: #f5f6fa;
+  --t-bg: #0f172a;
+  --t-heading-font: 'Outfit', sans-serif;
+  --t-border: 1px solid var(--t-primary);
+}
+
+/* 6. Vintage Patrika */
+.biodata-template[data-theme="vintage"] {
+  --t-primary: #8b4513; /* Saddle brown */
+  --t-secondary: #cd853f; /* Peru */
+  --t-text: #5c4033;
+  --t-bg: #fdf5e6; /* Old lace */
+  --t-heading-font: 'Playfair Display', serif;
+  --t-body-font: 'Playfair Display', serif;
+  --t-border: 3px double var(--t-primary);
+}
+
+/* 7. Minimalist Modern */
+.biodata-template[data-theme="minimalist"] {
+  --t-primary: #2d3436; /* Dark slate */
+  --t-secondary: #636e72; /* Gray */
+  --t-text: #2d3436;
+  --t-bg: #ffffff;
+  --t-heading-font: 'Inter', sans-serif;
+  --t-body-font: 'Inter', sans-serif;
+  --t-border: none;
+}
+
+/* 8. Cream & Maroon */
+.biodata-template[data-theme="cream-maroon"] {
+  --t-primary: #800000; /* Maroon */
+  --t-secondary: #a0522d; /* Sienna */
+  --t-text: #2c1a1a;
+  --t-bg: #fffdd0; /* Cream */
+  --t-heading-font: 'Playfair Display', serif;
+  --t-border: 1px solid var(--t-primary);
+}
+
+/* 9. Indigo Elegance */
+.biodata-template[data-theme="indigo"] {
+  --t-primary: #3f51b5; /* Indigo */
+  --t-secondary: #7986cb; /* Light Indigo */
+  --t-text: #1a237e;
+  --t-bg: #f8f9fe;
+  --t-heading-font: 'Outfit', sans-serif;
+  --t-border: 1px solid var(--t-secondary);
+}
+
+/* 10. Royal Purple */
+.biodata-template[data-theme="purple"] {
+  --t-primary: #4a148c; /* Deep purple */
+  --t-secondary: #ce93d8; /* Light purple */
+  --t-text: #2a0845;
+  --t-bg: #fdfafc;
+  --t-heading-font: 'Playfair Display', serif;
+  --t-border: 2px solid var(--t-secondary);
+}
+
+/* Common UI Components */
+.btn {
+  background-color: var(--sys-primary);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--sys-radius);
+  border: none;
+  font-family: var(--sys-font-sans);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn:hover {
+  background-color: var(--sys-primary-hover);
+  transform: translateY(-1px);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--sys-radius);
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: var(--sys-font-sans);
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+  background: white;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--sys-primary);
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.1);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #475569;
+  font-size: 0.9rem;
+}
